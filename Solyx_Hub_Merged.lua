@@ -33,7 +33,7 @@ local StarterGui = game:GetService("StarterGui")
 local TeleportService = game:GetService("TeleportService")
 local LocalPlayer = Players.LocalPlayer
 
-local redzlib = loadstring(game:HttpGet("https://raw.githubusercontent.com/92373839838383388273/Elahuumbtyilmbvauooppphbcrewqqweertyuiollkjjgffdsaazzccvbbnmmnabcdhigh/refs/heads/main/SolyxHub_Library_AZUL.lua%20(6).txt"))()
+local redzlib = loadstring(game:HttpGet("https://raw.githubusercontent.com/92373839838383388273/Naoseikakashshjwiwiaoamzndxbdei00010298-746466272811910193333356manwehabcdefg/refs/heads/main/SolyxHub_Library_AZUL.lua%20(6).txt"))()
 
 local Window = redzlib:MakeWindow({
     Title = "「Solyx Hub」",
